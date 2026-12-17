@@ -167,7 +167,7 @@ Enter the target position for PG_right_leg_pitch: 2
 Execute pre-trained walking patterns using RL policies:
 
 ```bash
-python3 dropbear_control/dropbear_control/walking_node.py
+ros2 run dropbear_control walking_node
 ```
 
 **Output:**
