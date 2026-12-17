@@ -10,6 +10,7 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
+        ('share/' + package_name + '/config', ['mocap_motions/config/joint_values.yaml']),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -20,13 +21,13 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'hand_controller = dropbear_control.hand_joints_publisher_node:main',
-            'leg_controller = dropbear_control.leg_joints_publisher_node:main',
-            'walking_node = dropbear_control.walking_node:main',
-            'idle_anim  = dropbear_control.mocap_motions.idle_anim_node:main',
-            'jump_anim  = dropbear_control.mocap_motions.jump_anim_node:main',
-            'run_anim   = dropbear_control.mocap_motions.run_anim_node:main',
-            'walk_anim  = dropbear_control.mocap_motions.walk_anim_node:main',
+            'hand_controller = joint_controls.hand_joints_publisher_node:main',
+            'leg_controller = joint_controls.leg_joints_publisher_node:main',
+            'walking_node = joint_controls.walking_node:main',
+            'idle_anim  = mocap_motions.idle_anim_node:main',
+            'jump_anim  = mocap_motions.jump_anim_node:main',
+            'run_anim   = mocap_motions.run_anim_node:main',
+            'walk_anim  = mocap_motions.walk_anim_node:main',
         ],
     },
 )
