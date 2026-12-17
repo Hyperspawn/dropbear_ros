@@ -335,7 +335,7 @@ This project is part of the Hyperspawn Robotics ecosystem. Contributions are wel
 
 ---
 
-**Ready to explore humanoid robotics? Start with Dropbear! Find more repos [here](https://github.com/Hyperspawn/repositories) 🚀**
+**Ready to explore humanoid robotics? Start with Dropbear! Find more repos [here](https://github.com/orgs/Hyperspawn/repositories) 🚀**
 
 ## How it fits
 
