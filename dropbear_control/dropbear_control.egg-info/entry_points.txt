@@ -1,0 +1,8 @@
+[console_scripts]
+hand_controller = joint_controls.hand_joints_publisher_node:main
+idle_anim = mocap_motions.idle_anim_node:main
+jump_anim = mocap_motions.jump_anim_node:main
+leg_controller = joint_controls.leg_joints_publisher_node:main
+run_anim = mocap_motions.run_anim_node:main
+walk_anim = mocap_motions.walk_anim_node:main
+walking_node = joint_controls.walking_node:main

@@ -22,7 +22,7 @@ class BaseAnimNode(Node):
 
     # ---------- core ----------
     def load_pose(self):
-        cfg_dir = os.path.join(get_package_share_directory('dropbear'), 'config')
+        cfg_dir = os.path.join(get_package_share_directory('dropbear_control'), 'config')
         yaml_path = os.path.join(cfg_dir, 'joint_values.yaml')
         with open(yaml_path, 'r') as f:
             data = yaml.safe_load(f)
